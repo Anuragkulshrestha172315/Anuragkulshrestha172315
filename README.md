@@ -1,9 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Anurag%20Kulshrestha&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Reliable%20backends%20%C2%B7%20Grounded%20GenAI%20agents&descSize=18&descAlignY=60" width="100%"/>
+<img src="banner.svg" alt="Anurag Kulshrestha banner" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+retry-safe+payment+backends;Designing+grounded+RAG+assistants;Shipping+autonomous+AI+agents+with+LangGraph;B.Tech+IoT+%40+MITS+Gwalior+%7C+Open+to+SDE+roles" alt="Typing intro"/></a>
 
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/anuragkulshrestha1723/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:kulshresthaa204@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://leetcode.com/u/Anurag_kulshrestha/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+
+</div>
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/anuragkulshrestha1723/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
