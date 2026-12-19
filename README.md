@@ -107,7 +107,7 @@ Chat with your own documents (PDF, DOCX, MD, TXT) and get answers **with source 
 
 ### 💳 Idempotent Payment Gateway
 
-<p align="center"><img src="payments-architecture.svg" alt="Payment gateway architecture" width="760"/></p>
+<p align="center"><img src="payment-architecture.svg" alt="Payment gateway architecture" width="760"/></p>
 
 A payment backend that **never double-charges**, even when clients retry.
 
