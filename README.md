@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Anurag%20Kulshrestha&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Reliable%20backends%20%C2%B7%20Grounded%20GenAI%20agents&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Anurag%20Kulshrestha&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Reliable%20backends%20%C2%B7%20Grounded%20GenAI%20agents&descSize=18&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+retry-safe+payment+backends;Designing+grounded+RAG+assistants;Shipping+autonomous+AI+agents+with+LangGraph;B.Tech+IoT+%40+MITS+Gwalior+%7C+Open+to+SDE+roles" alt="Typing intro"/></a>
 
@@ -89,15 +89,7 @@ RAG · Hybrid search · Embeddings · Tool calling · Agent workflows
 
 ### 🧠 Grounded RAG Assistant
 
-```mermaid
-flowchart LR
-  A["📄 Documents<br/>PDF · DOCX · MD · TXT"] --> B["✂️ Chunk + Embed"]
-  B --> C["🔎 Hybrid Search<br/>70% vector · 30% keyword"]
-  C --> D["🛡️ Safety Layer<br/>injection · redaction"]
-  D --> E["🤖 LLM<br/>Gemini → OpenAI fallback"]
-  E --> F["⚡ SSE stream<br/>answer + citations"]
-  F --> G[("MongoDB<br/>chat history")]
-```
+<p align="center"><img src="assets/rag-architecture.svg" alt="RAG architecture" width="100%"/></p>
 
 Chat with your own documents (PDF, DOCX, MD, TXT) and get answers **with source citations**.
 
@@ -115,17 +107,7 @@ Chat with your own documents (PDF, DOCX, MD, TXT) and get answers **with source 
 
 ### 💳 Idempotent Payment Gateway
 
-```mermaid
-flowchart LR
-  C["👤 Client<br/>retries with same key"] --> API["Express API<br/>Zod · HMAC webhooks"]
-  API --> R{{"Redis<br/>SET NX · 24h replay"}}
-  R --> M[("MongoDB<br/>ledger + outbox")]
-  M --> Q["BullMQ workers"]
-  Q --> P["💳 Razorpay"]
-  P --> W["🧾 Reconciliation worker"]
-  W --> M
-  M -. on failure .-> S["↩️ Refund saga<br/>compensating rollback"]
-```
+<p align="center"><img src="assets/payments-architecture.svg" alt="Payment gateway architecture" width="100%"/></p>
 
 A payment backend that **never double-charges**, even when clients retry.
 
@@ -144,13 +126,7 @@ A payment backend that **never double-charges**, even when clients retry.
 
 ### 🗓️ PlanPilot: Autonomous AI Scheduling Agent
 
-```mermaid
-flowchart LR
-  U["🗣️ User<br/>natural language"] --> L["🤖 LLM node<br/>Groq gpt-oss-120b"]
-  L -- "tool call" --> T["🛠️ Tools node<br/>create · retrieve events<br/>Zod validated"]
-  T -- "result" --> L
-  L -- "task done" --> A["✅ Final answer"]
-```
+<p align="center"><img src="assets/planpilot-architecture.svg" alt="PlanPilot agent loop" width="100%"/></p>
 
 Tell it what you need in plain English and the agent **creates and retrieves calendar events** by calling tools on its own.
 
@@ -177,10 +153,6 @@ Tell it what you need in plain English and the agent **creates and retrieves cal
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anuragkulshrestha172315&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anuragkulshrestha172315&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%"/>
