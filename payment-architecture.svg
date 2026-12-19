@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <style>
+      .bg{fill:#0d1117}
+      .box{fill:#161b22;stroke:#30363d;stroke-width:1.5;opacity:0;animation:in .6s ease-out forwards}
+      .t{fill:#e6edf3;font-size:15px;font-weight:700;text-anchor:middle;opacity:0;animation:in .6s ease-out forwards}
+      .s{fill:#8b949e;font-size:11.5px;text-anchor:middle;opacity:0;animation:in .6s ease-out forwards}
+      .flow{stroke:#58a6ff;stroke-width:2;fill:none;stroke-dasharray:6 6;animation:dash 1s linear infinite}
+      .flow2{stroke:#f0883e;stroke-width:2;fill:none;stroke-dasharray:6 6;animation:dash 1s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-12}}
+      @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#58a6ff"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0883e"/></marker>
+  </defs>
+  <rect class="bg" width="900" height="340" rx="14"/>
+  <text x="450" y="36" text-anchor="middle" fill="#7ee0ff" font-size="18" font-weight="700">Idempotent Payment Gateway · architecture</text>
+
+  <rect class="box" x="20" y="70" width="140" height="76" rx="10" style="animation-delay:.1s"/>
+  <text class="t" x="90" y="103" style="animation-delay:.1s">Client</text>
+  <text class="s" x="90" y="125" style="animation-delay:.1s">retries with same key</text>
+
+  <rect class="box" x="200" y="70" width="140" height="76" rx="10" style="animation-delay:.3s"/>
+  <text class="t" x="270" y="103" style="animation-delay:.3s">Express API</text>
+  <text class="s" x="270" y="125" style="animation-delay:.3s">Zod · HMAC webhooks</text>
+
+  <rect class="box" x="380" y="70" width="140" height="76" rx="10" style="animation-delay:.5s;stroke:#f85149"/>
+  <text class="t" x="450" y="103" style="animation-delay:.5s">Redis</text>
+  <text class="s" x="450" y="125" style="animation-delay:.5s">SET NX · 24h replay</text>
+
+  <rect class="box" x="560" y="70" width="140" height="76" rx="10" style="animation-delay:.7s;stroke:#3fb950"/>
+  <text class="t" x="630" y="103" style="animation-delay:.7s">MongoDB</text>
+  <text class="s" x="630" y="125" style="animation-delay:.7s">ledger + outbox</text>
+
+  <rect class="box" x="740" y="70" width="140" height="76" rx="10" style="animation-delay:.9s"/>
+  <text class="t" x="810" y="103" style="animation-delay:.9s">BullMQ</text>
+  <text class="s" x="810" y="125" style="animation-delay:.9s">outbox workers</text>
+
+  <rect class="box" x="740" y="205" width="140" height="76" rx="10" style="animation-delay:1.1s;stroke:#a371f7"/>
+  <text class="t" x="810" y="238" style="animation-delay:1.1s">Razorpay</text>
+  <text class="s" x="810" y="260" style="animation-delay:1.1s">payment provider</text>
+
+  <rect class="box" x="560" y="205" width="140" height="76" rx="10" style="animation-delay:1.3s"/>
+  <text class="t" x="630" y="238" style="animation-delay:1.3s">Reconciliation</text>
+  <text class="s" x="630" y="260" style="animation-delay:1.3s">settles stuck payments</text>
+
+  <rect class="box" x="380" y="205" width="140" height="76" rx="10" style="animation-delay:1.5s"/>
+  <text class="t" x="450" y="238" style="animation-delay:1.5s">Refund Saga</text>
+  <text class="s" x="450" y="260" style="animation-delay:1.5s">compensating rollback</text>
+
+  <g marker-end="url(#a)">
+    <path class="flow" d="M160 108 H196"/>
+    <path class="flow" d="M340 108 H376"/>
+    <path class="flow" d="M520 108 H556"/>
+    <path class="flow" d="M700 108 H736"/>
+    <path class="flow" d="M810 146 V201"/>
+  </g>
+  <g marker-end="url(#b)">
+    <path class="flow2" d="M740 243 H704"/>
+    <path class="flow2" d="M560 243 H524"/>
+  </g>
+  <path class="flow2" d="M630 205 V150" marker-end="url(#b)"/>
+
+  <circle r="5" fill="#ffd33d"><animateMotion dur="5s" repeatCount="indefinite" path="M20 108 H810 V243"/></circle>
+
+  <text x="450" y="312" text-anchor="middle" fill="#8b949e" font-size="13">Same request, same response · no duplicate charges · state and events committed together</text>
+</svg>
