@@ -1,16 +1,9 @@
 <div align="center">
 
-<img src="banner.svg" alt="Anurag Kulshrestha banner" width="100%"/>
+<img src="banner.svg" alt="Anurag Kulshrestha, AI Full-Stack Developer" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+retry-safe+payment+backends;Designing+grounded+RAG+assistants;Shipping+autonomous+AI+agents+with+LangGraph;B.Tech+IoT+%40+MITS+Gwalior+%7C+Open+to+SDE+roles" alt="Typing intro"/></a>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/anuragkulshrestha1723/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kulshresthaa204@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://leetcode.com/u/Anurag_kulshrestha/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-
-</div>
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/anuragkulshrestha1723/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -96,7 +89,7 @@ RAG · Hybrid search · Embeddings · Tool calling · Agent workflows
 
 ### 🧠 Grounded RAG Assistant
 
-<p align="center"><img src="assets/rag-architecture.svg" alt="RAG architecture" width="100%"/></p>
+<p align="center"><img src="rag-architecture.svg" alt="RAG architecture" width="760"/></p>
 
 Chat with your own documents (PDF, DOCX, MD, TXT) and get answers **with source citations**.
 
@@ -114,7 +107,7 @@ Chat with your own documents (PDF, DOCX, MD, TXT) and get answers **with source 
 
 ### 💳 Idempotent Payment Gateway
 
-<p align="center"><img src="assets/payments-architecture.svg" alt="Payment gateway architecture" width="100%"/></p>
+<p align="center"><img src="payments-architecture.svg" alt="Payment gateway architecture" width="760"/></p>
 
 A payment backend that **never double-charges**, even when clients retry.
 
@@ -133,7 +126,7 @@ A payment backend that **never double-charges**, even when clients retry.
 
 ### 🗓️ PlanPilot: Autonomous AI Scheduling Agent
 
-<p align="center"><img src="assets/planpilot-architecture.svg" alt="PlanPilot agent loop" width="100%"/></p>
+<p align="center"><img src="planpilot-architecture.svg" alt="PlanPilot agent loop" width="760"/></p>
 
 Tell it what you need in plain English and the agent **creates and retrieves calendar events** by calling tools on its own.
 
