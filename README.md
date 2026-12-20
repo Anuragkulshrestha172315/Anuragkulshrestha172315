@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Anurag Kulshrestha, AI Full-Stack Developer" width="100%"/>
+<img src="banner.svg" alt="Anurag Kulshrestha, AI Full-Stack Developer" width="70%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+retry-safe+payment+backends;Designing+grounded+RAG+assistants;Shipping+autonomous+AI+agents+with+LangGraph;B.Tech+IoT+%40+MITS+Gwalior+%7C+Open+to+SDE+roles" alt="Typing intro"/></a>
 
